@@ -1,0 +1,7 @@
+{
+  "name": "Lens AI - 万物百科",
+  "description": "Snap a photo or upload an image to identify objects, plants, animals, and more. Get instant educational insights powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
